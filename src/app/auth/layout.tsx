@@ -1,0 +1,11 @@
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+
+export const metadata: Metadata = {
+  title: "workspace os",
+  description: "team collaboration and HRMS platform",
+};
+
+export default function AuthLayout({ children }: { children: ReactNode }) {
+  return children;
+}
