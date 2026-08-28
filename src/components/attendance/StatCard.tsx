@@ -4,6 +4,8 @@ interface StatCardProps {
   icon: ReactNode;
   iconBg: string;
   value: string;
+  
+  
   label: string;
 }
 
